@@ -1,0 +1,1008 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Barrigas Cerveceras</title>
+
+<link rel="icon" type="image/png" href="assets/img/favicon.png">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Explora el fascinante mundo de la cerveza: desde sus orígenes milenarios y los ingredientes básicos hasta los procesos de elaboración y la diversidad de estilos modernos en esta guía educativa e interactiva.">
+    <meta name="author" content="Julia Mastral">
+    <meta name="keywords" content="cerveza, historia de la cerveza, tipos de cerveza, elaboración artesanal, ingredientes cerveza, cultura cervecera, malta, lúpulo, fermentación">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://barrigascerveceras.com/">
+    <meta property="og:title" content="Historia, Tipos y Cultura de la Cerveza">
+    <meta property="og:description" content="Descubre la ciencia, el arte y la tradición detrás de la bebida más antigua de la humanidad. Una guía visual sobre su elaboración y variedades.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=2070&auto=format&fit=crop">
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://barrigascerveceras.com/">
+    <meta name="twitter:title" content="Historia, Tipos y Cultura de la Cerveza">
+    <meta name="twitter:description" content="Descubre la ciencia, el arte y la tradición detrás de la bebida más antigua de la humanidad. Una guía visual sobre su elaboración y variedades.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=2070&auto=format&fit=crop">
+
+    <!-- JSON-LD Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Article",
+          "headline": "Historia, Tipos y Cultura de la Cerveza: El Líquido que Construyó Civilizaciones",
+          "description": "Una guía interactiva completa sobre los orígenes milenarios, ingredientes básicos, procesos de elaboración y diversidad de estilos de la cerveza.",
+          "author": {
+            "@type": "Person",
+            "name": "Julia Mastral",
+            "jobTitle": "Maestra Cervecera"
+          },
+          "datePublished": "2024-05-20",
+          "image": "https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=2070&auto=format&fit=crop",
+          "publisher": {
+            "@type": "Organization",
+            "name": "Barrigas Cerveceras",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://barrigascerveceras.com/logo.png"
+            }
+          },
+          "mainEntityOfPage": {
+            "@type": "WebPage",
+            "@id": "https://barrigascerveceras.com/"
+          }
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "¿Cuál es el origen de la cerveza?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Su origen se remonta a los sumerios en Mesopotamia, hace unos 6,000 años. Descubrieron accidentalmente que el grano de cereal fermentado producía una bebida nutritiva y embriagadora que consideraban un regalo de los dioses."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuáles son los ingredientes principales?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Básicamente son cuatro: Agua (el solvente), Malta (aporta azúcar y color), Lúpulo (aporta amargor y aroma) y Levadura (transforma el azúcar en alcohol y gas)."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué diferencia hay entre lager y ale?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "La diferencia principal es la levadura y la temperatura de fermentación. Las Ale fermentan a temperaturas más cálidas y la levadura sube a la superficie, dando sabores más complejos y frutales. Las Lager fermentan en frío, la levadura baja al fondo y producen un sabor más limpio y refrescante."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Cuál es la temperatura ideal para servir cerveza?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "Depende del estilo. Las Lager suelen servirse muy frías (3-7°C). Las Ale más ligeras entre 7-10°C, y las Ales oscuras o potentes pueden servirse hasta a 12-14°C para apreciar todos sus matices aromáticos."
+              }
+            },
+            {
+              "@type": "Question",
+              "name": "¿Qué tipos de cerveza existen?",
+              "acceptedAnswer": {
+                "@type": "Answer",
+                "text": "¡Cientos! Pero los más comunes son la Pilsner (rubia y ligera), IPA (muy lupulada y amarga), Stout (negra y con notas a café/chocolate), Trigo (turbia y refrescante) y Pale Ale (equilibrada y aromática)."
+              }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        beer: {
+                            light: '#fef3c7', // amber-50
+                            DEFAULT: '#f59e0b', // amber-500
+                            dark: '#b45309', // amber-700
+                            foam: '#fafaf9', // stone-50
+                            glass: '#e7e5e4', // stone-200
+                        },
+                        dark: '#1c1917', // stone-900
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        header: ['Archivo Black', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <!-- Chart.js -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@300;400;700;800&display=swap');
+
+        body {
+            background-color: #fcfbf8;
+            color: #1c1917;
+            overflow-x: hidden;
+            font-family: 'Inter', sans-serif;
+            font-weight: 300;
+        }
+
+        h1, h2, h3, .font-header {
+            font-family: 'Archivo Black', sans-serif;
+            text-transform: uppercase;
+            letter-spacing: -0.02em;
+        }
+
+        h4, .subtitle-bold {
+            font-family: 'Inter', sans-serif;
+            font-weight: 800;
+        }
+
+        .beer-gradient {
+            background: linear-gradient(180deg, rgba(250, 250, 249, 0.1) 0%, rgba(245, 158, 11, 0.4) 50%, rgba(180, 83, 9, 0.6) 100%);
+        }
+
+        .glass-effect {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(231, 229, 228, 0.5);
+        }
+
+        .scroll-section {
+            scroll-margin-top: 5rem;
+        }
+
+        .hero-banner {
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.4)), url('https://images.unsplash.com/photo-1535958636474-b021ee887b13?q=80&w=2070&auto=format&fit=crop');
+            background-size: cover;
+            background-position: center;
+            background-attachment: scroll;
+        }
+        @media (min-width: 1024px) {
+            .hero-banner {
+                background-attachment: fixed;
+            }
+        }
+
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 700px;
+            margin: auto;
+            height: 350px;
+        }
+
+        ::-webkit-scrollbar { width: 8px; }
+        ::-webkit-scrollbar-track { background: #fef3c7; }
+        ::-webkit-scrollbar-thumb { background: #f59e0b; border-radius: 4px; }
+
+        .tab-active {
+            background-color: #f59e0b;
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 10px 15px -3px rgba(245, 158, 11, 0.3);
+            font-weight: 800;
+        }
+        .tab-inactive {
+            background-color: #e7e5e4;
+            color: #44403c;
+            font-weight: 400;
+        }
+
+        #sidebar-nav {
+            transform: translateX(100%);
+            transition: transform 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        #sidebar-nav.open {
+            transform: translateX(0);
+        }
+        .nav-overlay {
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.3s ease;
+        }
+        .nav-overlay.active {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .animate-fadeIn {
+            animation: fadeIn 0.5s ease-out;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* Carousel Styles */
+        .carousel-container {
+            position: relative;
+            overflow: hidden;
+            border-radius: 2rem;
+        }
+        .carousel-track {
+            display: flex;
+            transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .carousel-slide {
+            min-width: 100%;
+            position: relative;
+        }
+
+        /* Comic Style Styles */
+        .comic-panel {
+            border: 4px solid #1c1917;
+            box-shadow: 8px 8px 0px #f59e0b;
+            transition: all 0.2s ease;
+        }
+        .comic-panel:hover {
+            transform: translate(-2px, -2px);
+            box-shadow: 12px 12px 0px #b45309;
+        }
+        .comic-connector {
+            background: repeating-linear-gradient(
+                45deg,
+                #1c1917,
+                #1c1917 10px,
+                transparent 10px,
+                transparent 20px
+            );
+            height: 4px;
+        }
+
+        /* FAQ Accordion Styles */
+        .faq-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.3s ease-out, padding 0.3s ease;
+        }
+/* Animación del título del hero */
+.hero-title {
+    opacity: 0;
+    transform: translateY(30px);
+    animation: heroFadeUp 1.2s ease-out forwards;
+}
+
+@keyframes heroFadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+        .faq-item.active .faq-content {
+            max-height: 500px;
+            padding-bottom: 1.5rem;
+        }
+        .faq-item.active .faq-icon {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Navigation Bar -->
+    <nav class="sticky top-0 z-50 glass-effect border-b border-beer-glass">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16 items-center">
+                <div class="flex-shrink-0 font-header text-2xl text-beer-dark">
+                    Barrigas cerveceras
+                </div>
+                <button onclick="toggleMenu()" class="p-2 rounded-lg hover:bg-beer-light transition-colors focus:outline-none" aria-label="Menu">
+                    <div class="w-6 h-0.5 bg-beer-dark mb-1.5 transition-all"></div>
+                    <div class="w-6 h-0.5 bg-beer-dark mb-1.5 transition-all"></div>
+                    <div class="w-6 h-0.5 bg-beer-dark transition-all"></div>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Sidebar Overlay -->
+    <div id="nav-overlay" onclick="toggleMenu()" class="nav-overlay fixed inset-0 bg-black/50 z-[60]"></div>
+
+    <!-- Sidebar Navigation Menu -->
+    <aside id="sidebar-nav" class="fixed top-0 right-0 h-full w-72 md:w-80 bg-white z-[70] shadow-2xl flex flex-col">
+        <div class="p-6 border-b border-beer-glass flex justify-between items-center bg-beer-light">
+            <span class="font-header text-xl text-beer-dark">Navegación</span>
+            <button onclick="toggleMenu()" class="text-3xl text-beer-dark leading-none">&times;</button>
+        </div>
+        <div class="flex-grow py-8 overflow-y-auto">
+            <nav class="flex flex-col px-4 space-y-4">
+                <a href="#historia" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Historia</a>
+                <a href="#ingredientes" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Ingredientes</a>
+                <a href="#elaboracion" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Elaboración</a>
+                <a href="#tipos" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Tipología</a>
+                <a href="#nutricion" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Nutrición</a>
+                <a href="#cultura" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Servicio</a>
+                <a href="#faq" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Preguntas Frecuentes</a>
+                <a href="#interes-personal" onclick="toggleMenu()" class="p-4 text-lg font-bold text-dark hover:bg-beer-light rounded-xl transition-colors border-l-4 border-transparent hover:border-beer">Mi Interés</a>
+            </nav>
+        </div>
+        <div class="p-8 bg-stone-50 text-center text-xs text-stone-400">
+            Explora la cultura cervecera de forma interactiva.
+        </div>
+    </aside>
+
+    <!-- Hero Section -->
+    <header class="hero-banner relative min-h-[85vh] flex items-center justify-center border-b-8 border-beer px-4 overflow-hidden">
+        <div class="absolute inset-0 beer-gradient"></div>
+        <div class="max-w-4xl mx-auto text-center relative z-10">
+            <div class="inline-block px-4 py-1 rounded-full bg-beer text-white font-bold text-xs uppercase tracking-widest mb-6 shadow-lg shadow-amber-500/20 font-sans">La Alquimia del Ámbar</div>
+<h1 class="hero-title text-5xl md:text-7xl text-white mb-6 drop-shadow-2xl leading-[1.1]">
+    El Líquido que Construyó Civilizaciones
+</h1>
+            <p class="text-xl md:text-2xl text-stone-100 leading-relaxed mb-10 drop-shadow-lg max-w-3xl mx-auto font-light">
+                Más que una bebida, la cerveza es ciencia, arte y tradición. Explora sus orígenes milenarios y la cultura moderna.
+            </p>
+            <a href="#historia" class="inline-block bg-beer text-white font-bold py-4 px-12 rounded-full hover:bg-beer-dark transition-all duration-300 shadow-2xl transform hover:-translate-y-1 font-sans uppercase tracking-wider">
+                Comenzar el Viaje
+            </a>
+        </div>
+    </header>
+
+    <!-- Galería Interactiva (Carousel) -->
+    <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
+        <div class="carousel-container shadow-2xl bg-black group">
+            <div id="carouselTrack" class="carousel-track">
+                <!-- Slide 1 -->
+                <div class="carousel-slide">
+                    <img src="assets/img/cerveza1.png" alt="Vaso de cerveza artesanal servida con una corona de espuma perfecta" class="w-full h-[400px] md:h-[600px] object-cover opacity-80">
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <h3 class="text-2xl font-header">El Servicio Perfecto</h3>
+                        <p class="font-light opacity-90">Una corona de espuma de dos dedos protege el aroma y sabor del lúpulo.</p>
+                    </div>
+                </div>
+                <!-- Slide 2 -->
+                <div class="carousel-slide">
+                    <img src="assets/img/cerveza2.png" alt="Maestro cervecero supervisando la producción en una fábrica moderna" class="w-full h-[400px] md:h-[600px] object-cover opacity-80">
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <h3 class="text-2xl font-header">Maestría Cervecera</h3>
+                        <p class="font-light opacity-90">La combinación exacta de tradición artesanal y control de calidad industrial.</p>
+                    </div>
+                </div>
+                <!-- Slide 3 -->
+                <div class="carousel-slide">
+                    <img src="assets/img/cerveza3.png" alt="Bodegón con lúpulo fresco, granos de malta, cebada y levadura" class="w-full h-[400px] md:h-[600px] object-cover opacity-80">
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <h3 class="text-2xl font-header">Ingredientes Nobles</h3>
+                        <p class="font-light opacity-90">Agua, malta, lúpulo y levadura: los cuatro pilares de la pureza.</p>
+                    </div>
+                </div>
+                <!-- Slide 4 -->
+                <div class="carousel-slide">
+                    <img src="assets/img/cerveza4.png" alt="Hileras de barriles de madera y fermentadores de acero inoxidable en bodega" class="w-full h-[400px] md:h-[600px] object-cover opacity-80">
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <h3 class="text-2xl font-header">Maduración y Reposo</h3>
+                        <p class="font-light opacity-90">Donde el tiempo y la temperatura transforman el mosto en cerveza.</p>
+                    </div>
+                </div>
+                <!-- Slide 5 -->
+                <div class="carousel-slide">
+                    <img src="assets/img/cerveza5.png" alt="Diferentes tipos de cerveza (Lager, Ale, Stout) servidas en su cristalería específica" class="w-full h-[400px] md:h-[600px] object-cover opacity-80">
+                    <div class="absolute bottom-0 left-0 right-0 p-8 bg-gradient-to-t from-black/80 to-transparent text-white">
+                        <h3 class="text-2xl font-header">Variedad de Estilos</h3>
+                        <p class="font-light opacity-90">Desde la frescura de una Lager hasta la complejidad de una Stout.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Controls -->
+            <button onclick="moveCarousel(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/20 hover:bg-beer text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100 backdrop-blur-md">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7" />
+                </svg>
+            </button>
+            <button onclick="moveCarousel(1)" class="absolute right-4 top-1/2 -translate-y-1/2 w-12 h-12 rounded-full bg-white/20 hover:bg-beer text-white flex items-center justify-center transition-all opacity-0 group-hover:opacity-100 backdrop-blur-md">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7" />
+                </svg>
+            </button>
+
+            <!-- Indicators -->
+            <div class="absolute bottom-4 right-8 flex gap-2" id="carouselIndicators"></div>
+        </div>
+    </section>
+
+    <main class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-16 space-y-32">
+
+        <!-- Historia -->
+        <section id="historia" class="scroll-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-dark mb-4">Orígenes y Evolución</h2>
+                <div class="w-24 h-1 bg-beer mx-auto rounded-full"></div>
+            </div>
+            
+            <div class="relative border-l-4 border-beer-glass ml-4 md:ml-12 space-y-12 py-4 max-w-4xl mx-auto">
+                <div class="relative pl-10 group">
+                    <div class="absolute w-5 h-5 bg-beer rounded-full -left-[12px] top-1.5 border-4 border-white shadow-md transition-transform group-hover:scale-125"></div>
+                    <h3 class="text-2xl text-beer-dark">4000 a.C. - Mesopotamia</h3>
+                    <p class="mt-2 text-gray-700 text-lg">Los sumerios documentan la primera receta escrita en la historia humana: una oda a Ninkasi, la diosa de la cerveza.</p>
+                </div>
+                <div class="relative pl-10 group">
+                    <div class="absolute w-5 h-5 bg-beer rounded-full -left-[12px] top-1.5 border-4 border-white shadow-md transition-transform group-hover:scale-125"></div>
+                    <h3 class="text-2xl text-beer-dark">Edad Media - Europa</h3>
+                    <p class="mt-2 text-gray-700 text-lg">Los monasterios perfeccionan la técnica e introducen el <strong class="font-bold">lúpulo</strong>, que añade amargor y actúa como conservante natural.</p>
+                </div>
+                <div class="relative pl-10 group">
+                    <div class="absolute w-5 h-5 bg-beer rounded-full -left-[12px] top-1.5 border-4 border-white shadow-md transition-transform group-hover:scale-125"></div>
+                    <h3 class="text-2xl text-beer-dark">1516 - Reinheitsgebot</h3>
+                    <p class="mt-2 text-gray-700 text-lg">La "Ley de la Pureza" alemana dicta que la cerveza solo puede contener Agua, Cebada Malteada y Lúpulo.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Ingredientes -->
+        <section id="ingredientes" class="scroll-section bg-stone-50 p-8 md:p-12 rounded-[2.5rem] shadow-inner border border-stone-200">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl text-dark mb-4">La Alquimia</h2>
+                <p class="max-w-2xl mx-auto text-gray-600 font-light">Interactúa con los ingredientes para descubrir cómo definen el alma de la cerveza.</p>
+            </div>
+
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-10">
+                <button onclick="showIngredient('agua')" id="btn-agua" class="tab-active p-5 rounded-2xl text-lg text-center transition-all duration-300">
+                    <span class="text-3xl block mb-2">💧</span> Agua
+                </button>
+                <button onclick="showIngredient('malta')" id="btn-malta" class="tab-inactive p-5 rounded-2xl text-lg text-center transition-all duration-300">
+                    <span class="text-3xl block mb-2">🌾</span> Malta
+                </button>
+                <button onclick="showIngredient('lupulo')" id="btn-lupulo" class="tab-inactive p-5 rounded-2xl text-lg text-center transition-all duration-300">
+                    <span class="text-3xl block mb-2">🌿</span> Lúpulo
+                </button>
+                <button onclick="showIngredient('levadura')" id="btn-levadura" class="tab-inactive p-5 rounded-2xl text-lg text-center transition-all duration-300">
+                    <span class="text-3xl block mb-2">🧬</span> Levadura
+                </button>
+            </div>
+
+            <div id="ingredient-display" class="glass-effect p-10 rounded-3xl min-h-[250px] shadow-xl"></div>
+        </section>
+
+        <!-- Elaboración -->
+        <section id="elaboracion" class="scroll-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-dark mb-4">Cómo se elabora la cerveza</h2>
+                <p class="text-gray-600 max-w-2xl mx-auto font-light">Una crónica visual de la transformación del grano en oro líquido.</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10 max-w-6xl mx-auto px-4">
+                <!-- Paso 1 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">01</div>
+                    <div class="text-5xl mb-4">🌾</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">1. Malteado</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">Se germina y seca el grano de cebada para activar las enzimas necesarias.</p>
+                </div>
+
+                <!-- Paso 2 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden lg:mt-8">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">02</div>
+                    <div class="text-5xl mb-4">🥣</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">2. Maceración</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">El grano molido se mezcla con agua caliente para extraer los azúcares fermentables.</p>
+                </div>
+
+                <!-- Paso 3 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden lg:mt-16">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">03</div>
+                    <div class="text-5xl mb-4">🔥</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">3. Cocción</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">Se hierve el mosto y se añade el lúpulo para aportar amargor y aroma.</p>
+                </div>
+
+                <!-- Paso 4 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">04</div>
+                    <div class="text-5xl mb-4">🧪</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">4. Fermentación</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">La levadura consume los azúcares y los transforma mágicamente en alcohol y CO2.</p>
+                </div>
+
+                <!-- Paso 5 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden lg:mt-8">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">05</div>
+                    <div class="text-5xl mb-4">❄️</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">5. Maduración</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">La cerveza reposa en frío para clarificarse y redondear sus perfiles de sabor.</p>
+                </div>
+
+                <!-- Paso 6 -->
+                <div class="comic-panel bg-white p-6 rounded-lg relative overflow-hidden lg:mt-16">
+                    <div class="absolute -top-2 -right-2 bg-beer text-white font-header px-4 py-2 transform rotate-12 border-4 border-dark">06</div>
+                    <div class="text-5xl mb-4">🍺</div>
+                    <h4 class="text-xl text-beer-dark mb-2 uppercase italic">6. Envasado</h4>
+                    <p class="text-stone-600 text-sm leading-relaxed">Se filtra y se introduce en botellas, latas o barriles lista para disfrutar.</p>
+                </div>
+            </div>
+            
+            <div class="hidden lg:block max-w-5xl mx-auto mt-20 comic-connector rounded-full opacity-20"></div>
+        </section>
+
+        <!-- Tipos -->
+        <section id="tipos" class="scroll-section">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="space-y-6">
+                    <h2 class="text-4xl text-dark">Taxonomía Cervecera</h2>
+                    <p class="text-gray-700 text-lg leading-relaxed font-light">
+                        Casi todas las cervezas se dividen en dos grandes familias según su levadura.
+                    </p>
+                    <div class="space-y-4">
+                        <div class="p-6 bg-white rounded-2xl shadow-sm border-l-8 border-beer hover:shadow-md transition-shadow">
+                            <h4 class="text-xl text-dark mb-1">Ale (Alta Fermentación)</h4>
+                            <p class="text-gray-600 font-light">Perfiles complejos, frutales y servidas a mayor temperatura.</p>
+                        </div>
+                        <div class="p-6 bg-white rounded-2xl shadow-sm border-l-8 border-beer-light hover:shadow-md transition-shadow">
+                            <h4 class="text-xl text-dark mb-1">Lager (Baja Fermentación)</h4>
+                            <p class="text-gray-600 font-light">Limpias, crujientes y refrescantes.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="glass-effect p-8 rounded-[2rem] shadow-xl">
+                    <div class="chart-container">
+                        <canvas id="typesChart"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Nutrición -->
+        <section id="nutricion" class="scroll-section bg-beer-light p-10 md:p-16 rounded-[3rem] shadow-xl border border-beer-glass relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-64 h-64 bg-beer opacity-5 rounded-full -mr-32 -mt-32 blur-3xl"></div>
+            <div class="text-center mb-12 relative z-10">
+                <h2 class="text-4xl text-beer-dark mb-4">Perfil Nutricional</h2>
+                <div class="chart-container mx-auto mb-12">
+                    <canvas id="nutriChart"></canvas>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 text-left">
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-beer-glass shadow-sm">
+                        <h4 class="text-beer-dark text-lg mb-2">Antioxidantes</h4>
+                        <p class="text-sm text-stone-600 font-light">Polifenoles derivados del lúpulo y malta.</p>
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-beer-glass shadow-sm">
+                        <h4 class="text-beer-dark text-lg mb-2">Salud Ósea</h4>
+                        <p class="text-sm text-stone-600 font-light">Rica fuente de Silicio natural biodisponible.</p>
+                    </div>
+                    <div class="bg-white/70 backdrop-blur-sm p-6 rounded-2xl border border-beer-glass shadow-sm">
+                        <h4 class="text-beer-dark text-lg mb-2">Vitaminas B</h4>
+                        <p class="text-sm text-stone-600 font-light">Aporte de B6, B12 y ácido fólico.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Cultura y Servicio -->
+        <section id="cultura" class="scroll-section">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-dark mb-4">Maestría en el Servicio</h2>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="group bg-white rounded-3xl shadow-sm border border-stone-100 overflow-hidden hover:shadow-xl transition-all hover:-translate-y-2">
+                    <div class="h-40 overflow-hidden">
+    <img src="assets/img/videohistoria.png"
+    alt="Video historia de la cerveza"
+    class="w-full h-full object-cover">
+</div>
+                    <div class="p-6">
+                        <h4 class="text-xl mb-2">Historia</h4>
+                        <p class="text-gray-500 text-sm mb-4 font-light">Evolución de la bebida a través de los siglos.</p>
+                        <a href="https://www.youtube.com/watch?v=8cqeFkP15tE" target="_blank" class="block w-full text-center py-3 bg-red-600 text-white rounded-xl font-bold hover:bg-red-700 transition-colors font-sans text-xs uppercase tracking-widest">Ver</a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-3xl shadow-sm border border-stone-100 overflow-hidden hover:shadow-xl transition-all hover:-translate-y-2">
+                    <div class="h-40 overflow-hidden">
+    <img src="assets/img/videoservicio.png"
+    alt="Video servicio de cerveza"
+    class="w-full h-full object-cover">
+</div>
+                    <div class="p-6">
+                        <h4 class="text-xl mb-2">El Servicio</h4>
+                        <p class="text-gray-500 text-sm mb-4 font-light">Técnicas esenciales para la caña perfecta.</p>
+                        <a href="https://www.youtube.com/watch?v=AbnFJ92gZd4" target="_blank" class="block w-full text-center py-3 bg-red-600 text-white rounded-xl font-bold hover:bg-red-700 transition-colors font-sans text-xs uppercase tracking-widest">Ver</a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-3xl shadow-sm border border-stone-100 overflow-hidden hover:shadow-xl transition-all hover:-translate-y-2">
+                    <div class="h-40 overflow-hidden">
+    <img src="assets/img/videoproduccion.png"
+    alt="Video producción de cerveza"
+    class="w-full h-full object-cover">
+</div>
+                    <div class="p-6">
+                        <h4 class="text-xl mb-2">Producción</h4>
+                        <p class="text-gray-500 text-sm mb-4 font-light">Conoce la alquimia tras cada gota.</p>
+                        <a href="https://www.youtube.com/watch?v=nvcF2OlCHIE" target="_blank" class="block w-full text-center py-3 bg-red-600 text-white rounded-xl font-bold hover:bg-red-700 transition-colors font-sans text-xs uppercase tracking-widest">Ver</a>
+                    </div>
+                </div>
+                <div class="group bg-white rounded-3xl shadow-sm border border-stone-100 overflow-hidden hover:shadow-xl transition-all hover:-translate-y-2">
+                   <div class="h-40 overflow-hidden">
+    <img src="assets/img/videoestilos.png"
+    alt="Video estilos de cerveza"
+    class="w-full h-full object-cover">
+</div>
+                    <div class="p-6">
+                        <h4 class="text-xl mb-2">Estilos</h4>
+                        <p class="text-gray-500 text-sm mb-4 font-light">Distingue entre Lager y Ale.</p>
+                        <a href="https://www.youtube.com/watch?v=nZB6NzLkXDI" target="_blank" class="block w-full text-center py-3 bg-red-600 text-white rounded-xl font-bold hover:bg-red-700 transition-colors font-sans text-xs uppercase tracking-widest">Ver</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Mi interés por la cultura de la cerveza (E-E-A-T Section) -->
+        <section id="interes-personal" class="scroll-section max-w-5xl mx-auto px-4">
+            <div class="bg-stone-50 border border-beer-glass rounded-[3rem] p-8 md:p-16 shadow-inner relative overflow-hidden">
+                <div class="absolute top-0 right-0 p-8 opacity-5 text-8xl pointer-events-none">🍺</div>
+                
+                <div class="relative z-10">
+                    <h2 class="text-3xl md:text-4xl text-dark mb-8 text-center md:text-left underline decoration-beer decoration-4 underline-offset-8">Mi interés por la cultura de la cerveza</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-12 gap-10">
+                        <div class="md:col-span-12 space-y-6 text-stone-700 leading-relaxed text-lg font-light">
+                            <p class="border-l-4 border-beer pl-6 italic text-xl text-dark">
+                                "La cerveza no es solo una bebida; es un testamento líquido de la ingeniería humana y la evolución social a lo largo de los milenios."
+                            </p>
+                            
+                            <p>
+                                Mi fascinación por este mundo comenzó con la curiosidad técnica: ¿cómo es posible que apenas cuatro ingredientes básicos —agua, cebada, lúpulo y levadura— puedan generar una paleta de sabores tan diversa, desde el amargor resinoso de una IPA hasta el dulzor tostado de una Stout? Esta pregunta me llevó a explorar no solo los procesos químicos de fermentación, sino también la rica historia que une a civilizaciones enteras en torno a un caldero de mosto.
+                            </p>
+                            
+                            <p>
+                                Para mí, la cultura de la cerveza representa el equilibrio perfecto entre la precisión científica y el instinto creativo. He dedicado años a estudiar los estilos clásicos y las nuevas tendencias de la elaboración artesanal, entendiendo que cada vaso servido cuenta una historia de geografía, agricultura y herencia cultural. Compartir este conocimiento es mi manera de honrar una tradición que lleva construyéndose más de seis mil años.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Preguntas Frecuentes (FAQ) -->
+        <section id="faq" class="scroll-section max-w-4xl mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-4xl text-dark mb-4">Preguntas frecuentes sobre la cerveza</h2>
+                <div class="w-24 h-1 bg-beer mx-auto rounded-full"></div>
+            </div>
+
+            <div class="space-y-4">
+                <!-- FAQ Item 1 -->
+                <div class="faq-item group bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all hover:border-beer cursor-pointer shadow-sm" onclick="toggleFaq(this)">
+                    <div class="p-6 flex justify-between items-center">
+                        <h4 class="text-lg text-dark transition-colors group-hover:text-beer-dark">¿Cuál es el origen de la cerveza?</h4>
+                        <span class="faq-icon text-beer transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-content px-6">
+                        <p class="text-stone-600 leading-relaxed font-light">
+                            Su origen se remonta a los sumerios en Mesopotamia, hace unos 6,000 años. Descubrieron accidentalmente que el grano de cereal fermentado producía una bebida nutritiva y embriagadora que consideraban un regalo de los dioses.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 2 -->
+                <div class="faq-item group bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all hover:border-beer cursor-pointer shadow-sm" onclick="toggleFaq(this)">
+                    <div class="p-6 flex justify-between items-center">
+                        <h4 class="text-lg text-dark transition-colors group-hover:text-beer-dark">¿Cuáles son los ingredientes principales?</h4>
+                        <span class="faq-icon text-beer transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-content px-6">
+                        <p class="text-stone-600 leading-relaxed font-light">
+                            Básicamente son cuatro: <strong>Agua</strong> (el solvente), <strong>Malta</strong> (aporta azúcar y color), <strong>Lúpulo</strong> (aporta amargor y aroma) y <strong>Levadura</strong> (transforma el azúcar en alcohol y gas).
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 3 -->
+                <div class="faq-item group bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all hover:border-beer cursor-pointer shadow-sm" onclick="toggleFaq(this)">
+                    <div class="p-6 flex justify-between items-center">
+                        <h4 class="text-lg text-dark transition-colors group-hover:text-beer-dark">¿Qué diferencia hay entre lager y ale?</h4>
+                        <span class="faq-icon text-beer transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-content px-6">
+                        <p class="text-stone-600 leading-relaxed font-light">
+                            La diferencia principal es la levadura y la temperatura de fermentación. Las <strong>Ale</strong> fermentan a temperaturas más cálidas y la levadura sube a la superficie, dando sabores más complejos y frutales. Las <strong>Lager</strong> fermentan en frío, la levadura baja al fondo y producen un sabor más limpio y refrescante.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 4 -->
+                <div class="faq-item group bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all hover:border-beer cursor-pointer shadow-sm" onclick="toggleFaq(this)">
+                    <div class="p-6 flex justify-between items-center">
+                        <h4 class="text-lg text-dark transition-colors group-hover:text-beer-dark">¿Cuál es la temperatura ideal para servir cerveza?</h4>
+                        <span class="faq-icon text-beer transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-content px-6">
+                        <p class="text-stone-600 leading-relaxed font-light">
+                            Depende del estilo. Las Lager suelen servirse muy frías (3-7°C). Las Ale más ligeras entre 7-10°C, y las Ales oscuras o potentes pueden servirse hasta a 12-14°C para apreciar todos sus matices aromáticos.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- FAQ Item 5 -->
+                <div class="faq-item group bg-white border border-stone-200 rounded-2xl overflow-hidden transition-all hover:border-beer cursor-pointer shadow-sm" onclick="toggleFaq(this)">
+                    <div class="p-6 flex justify-between items-center">
+                        <h4 class="text-lg text-dark transition-colors group-hover:text-beer-dark">¿Qué tipos de cerveza existen?</h4>
+                        <span class="faq-icon text-beer transition-transform duration-300">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7" />
+                            </svg>
+                        </span>
+                    </div>
+                    <div class="faq-content px-6">
+                        <p class="text-stone-600 leading-relaxed font-light">
+                            ¡Cientos! Pero los más comunes son la <strong>Pilsner</strong> (rubia y ligera), <strong>IPA</strong> (muy lupulada y amarga), <strong>Stout</strong> (negra y con notas a café/chocolate), <strong>Trigo</strong> (turbia y refrescante) y <strong>Pale Ale</strong> (equilibrada y aromática).
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+<footer class="bg-dark text-stone-300 pt-20 pb-10 border-t-8 border-beer">
+    <div class="max-w-7xl mx-auto px-6">
+        <!-- Grid principal de 4 columnas -->
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+            
+            <!-- Columna 1: Identidad -->
+            <div class="col-span-1 md:col-span-1 space-y-6 flex flex-col items-center md:items-start">
+                <div class="text-5xl mb-2">🍺</div>
+                <h3 class="text-white text-3xl font-black tracking-tighter italic uppercase font-header leading-none">
+                    BARRIGAS<br><span class="text-beer">CERVECERAS</span>
+                </h3>
+                <p class="text-sm leading-relaxed text-stone-500 text-center md:text-left italic">
+                    "Descubriendo la ciencia y la pasión que fluye en cada vaso."
+                </p>
+                <!-- Redes Sociales -->
+                <div class="flex gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center hover:bg-beer hover:text-white transition-all duration-300">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-stone-800 flex items-center justify-center hover:bg-beer hover:text-white transition-all duration-300">
+                        <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M19.615 3.184c-3.604-.246-11.631-.245-15.23 0-3.897.266-4.356 2.62-4.385 8.816.029 6.185.484 8.549 4.385 8.816 3.6.245 11.626.246 15.23 0 3.897-.266 4.356-2.62 4.385-8.816-.029-6.185-.484-8.549-4.385-8.816zm-10.615 12.816v-8l8 3.993-8 4.007z"/></svg>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Columna 2: Navegación -->
+            <div class="flex flex-col items-center md:items-start">
+                <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-xs border-b border-stone-800 pb-2">Contenidos</h4>
+                <ul class="space-y-4 text-sm text-center md:text-left">
+                    <li><a href="#historia" class="hover:text-beer transition-colors">Historia Milenaria</a></li>
+                    <li><a href="#proceso" class="hover:text-beer transition-colors">El Arte del Proceso</a></li>
+                    <li><a href="#estilos" class="hover:text-beer transition-colors">Estilos del Mundo</a></li>
+                    <li><a href="#salud" class="hover:text-beer transition-colors">Nutrición y Salud</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 3: Información -->
+            <div class="flex flex-col items-center md:items-start">
+                <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-xs border-b border-stone-800 pb-2">Proyecto</h4>
+                <ul class="space-y-4 text-sm text-center md:text-left">
+                    <li><a href="#" class="hover:text-beer transition-colors">Sobre la Autora</a></li>
+                    <li><a href="#" class="hover:text-beer transition-colors">Aviso Legal</a></li>
+                    <li><a href="#" class="hover:text-beer transition-colors">Política de Cookies</a></li>
+                    <li><a href="#" class="hover:text-beer transition-colors">Contacto</a></li>
+                </ul>
+            </div>
+
+            <!-- Columna 4: Mensaje Final -->
+            <div class="space-y-6 flex flex-col items-center md:items-start text-center md:text-left">
+                <h4 class="text-white font-bold mb-6 uppercase tracking-widest text-xs border-b border-stone-800 pb-2">Responsabilidad</h4>
+                <div class="bg-stone-800/30 p-4 rounded border border-stone-700/50">
+                    <p class="text-[11px] text-stone-500 italic">"Beber con moderación es un placer, conocer la historia es una virtud."</p>
+                </div>
+                <p class="text-[10px] text-stone-600 uppercase font-bold tracking-widest leading-tight">
+                    Disfruta con moderación <br> Solo para mayores de 18 años
+                </p>
+            </div>
+        </div>
+
+        <!-- Barra Inferior -->
+        <div class="pt-8 border-t border-stone-800/50 flex flex-col items-center gap-4">
+            <div class="h-px w-24 bg-beer"></div>
+            <p class="text-xl text-white italic tracking-widest uppercase font-header">Julia Mastral - Maestra Cervecera</p>
+            <p class="text-stone-500 text-[10px] tracking-[0.3em] font-light uppercase">
+                &copy; <span id="current-year"></span> PROYECTO EDUCATIVO
+            </p>
+        </div>
+    </div>
+</footer>
+
+<script>
+    // Asegura que el año se actualice automáticamente
+    document.getElementById('current-year').textContent = new Date().getFullYear();
+</script>
+
+    <script>
+        // Carousel Logic
+        let currentSlide = 0;
+        const track = document.getElementById('carouselTrack');
+        const slides = document.querySelectorAll('.carousel-slide');
+        const indicatorsContainer = document.getElementById('carouselIndicators');
+
+        slides.forEach((_, i) => {
+            const dot = document.createElement('button');
+            dot.className = `w-3 h-3 rounded-full transition-all ${i === 0 ? 'bg-beer w-8' : 'bg-white/30'}`;
+            dot.onclick = () => goToSlide(i);
+            indicatorsContainer.appendChild(dot);
+        });
+
+        function updateCarousel() {
+            track.style.transform = `translateX(-${currentSlide * 100}%)`;
+            const dots = indicatorsContainer.querySelectorAll('button');
+            dots.forEach((dot, i) => {
+                if (i === currentSlide) {
+                    dot.classList.add('bg-beer', 'w-8');
+                    dot.classList.remove('bg-white/30');
+                } else {
+                    dot.classList.remove('bg-beer', 'w-8');
+                    dot.classList.add('bg-white/30');
+                }
+            });
+        }
+
+        function moveCarousel(direction) {
+            currentSlide = (currentSlide + direction + slides.length) % slides.length;
+            updateCarousel();
+        }
+
+        function goToSlide(index) {
+            currentSlide = index;
+            updateCarousel();
+        }
+
+        setInterval(() => moveCarousel(1), 8000);
+
+        function toggleMenu() {
+            const sidebar = document.getElementById('sidebar-nav');
+            const overlay = document.getElementById('nav-overlay');
+            const isOpen = sidebar.classList.toggle('open');
+            overlay.classList.toggle('active', isOpen);
+            document.body.style.overflow = isOpen ? 'hidden' : 'auto';
+        }
+
+        // FAQ Toggle Logic
+        function toggleFaq(element) {
+            const isActive = element.classList.contains('active');
+            
+            // Close all other FAQs
+            document.querySelectorAll('.faq-item').forEach(item => {
+                item.classList.remove('active');
+            });
+
+            // If it wasn't active, open it
+            if (!isActive) {
+                element.classList.add('active');
+            }
+        }
+
+        const ingredientsData = {
+            agua: { 
+                title: "Agua (El Lienzo)", 
+                img: "assets/img/agua.png",
+                alt: "Agua pura",
+                text: "Representa hasta el 95% de la cerveza. Su composición mineral dicta el estilo local.", 
+                fact: "El agua blanda es para Pilsen, la dura para Stouts." 
+            },
+            malta: { 
+                title: "Malta de Cebada (El Alma)", 
+                img: "assets/img/malta.png",
+                alt: "Malta de cebada",
+                text: "Cereal tostado que aporta azúcares, color y cuerpo.", 
+                fact: "Define si la cerveza sabe a pan o a café." 
+            },
+            lupulo: { 
+                title: "Lúpulo (La Especia)", 
+                img: "assets/img/lupulo.png",
+                alt: "Lúpulo",
+                text: "Flores que dan amargor, aroma y conservan el líquido.", 
+                fact: "Las IPA nacieron para aguantar viajes largos en barco." 
+            },
+            levadura: { 
+                title: "Levadura (El Motor)", 
+                img: "assets/img/levadura.png",
+                alt: "Levadura",
+                text: "Microorganismos que crean el alcohol y las burbujas.", 
+                fact: "El cervecero hace el mosto, la levadura hace la cerveza." 
+            }
+        };
+
+        function showIngredient(id) {
+            const buttons = ['agua', 'malta', 'lupulo', 'levadura'];
+            buttons.forEach(btnId => {
+                const btn = document.getElementById(`btn-${btnId}`);
+                btn.classList.toggle('tab-active', btnId === id);
+                btn.classList.toggle('tab-inactive', btnId !== id);
+            });
+            const display = document.getElementById('ingredient-display');
+            const data = ingredientsData[id];
+            display.innerHTML = `
+                <div class="flex flex-col md:flex-row gap-10 items-center animate-fadeIn">
+                    <div class="w-40 h-40 md:w-52 md:h-52 flex-shrink-0 rounded-3xl bg-white shadow-2xl flex items-center justify-center overflow-hidden border-8 border-beer-light">
+                        <img src="${data.img}" alt="${data.alt}" class="w-full h-full object-cover">
+                    </div>
+                    <div>
+                        <h3 class="text-3xl text-beer-dark mb-4">${data.title}</h3>
+                        <p class="text-gray-700 leading-relaxed mb-6 text-xl font-light">${data.text}</p>
+                        <div class="inline-block px-4 py-2 bg-beer/10 rounded-lg text-beer-dark font-bold text-sm">
+                            Dato curioso: ${data.fact}
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+        
+        window.onload = () => {
+            document.getElementById('current-year').textContent = new Date().getFullYear();
+            showIngredient('agua');
+            
+            new Chart(document.getElementById('typesChart').getContext('2d'), {
+                type: 'doughnut',
+                data: {
+                    labels: ['Lager', 'Ale', 'Espontánea'],
+                    datasets: [{ data: [80, 18, 2], backgroundColor: ['#facc15', '#d97706', '#78716c'], borderWidth: 0 }]
+                },
+                options: { responsive: true, maintainAspectRatio: false, plugins: { legend: { position: 'bottom', labels: { font: { family: 'Inter', weight: 300 } } } } }
+            });
+
+            new Chart(document.getElementById('nutriChart').getContext('2d'), {
+                type: 'radar',
+                data: {
+                    labels: ['Carbs', 'Calorías', 'Vitamina B', 'Polifenoles', 'Silicio', 'Hidratación'],
+                    datasets: [{ 
+                        label: 'Perfil de Nutrientes', 
+                        data: [60, 70, 80, 50, 90, 85], 
+                        backgroundColor: 'rgba(245, 158, 11, 0.4)', 
+                        borderColor: '#f59e0b', 
+                        pointBackgroundColor: '#f59e0b' 
+                    }]
+                },
+                options: { 
+                    responsive: true, 
+                    maintainAspectRatio: false, 
+                    scales: { 
+                        r: { 
+                            angleLines: { color: 'rgba(28, 25, 23, 0.1)' },
+                            grid: { color: 'rgba(28, 25, 23, 0.1)' },
+                            pointLabels: { color: '#1c1917', font: { family: 'Inter', weight: 800, size: 12 } },
+                            ticks: { display: false } 
+                        } 
+                    },
+                    plugins: { legend: { display: false } }
+                }
+            });
+        };
+    </script>
+</body>
+</html>
